@@ -1,4 +1,7 @@
 
+## **Live Deployment Link : https://steel-eye-assignment.vercel.app/**
+
+
 ### **Q1 . Explain what the simple List component does**
 
 The List component is a basic React component that displays a list of clickable items based on an array of items passed as a prop. It uses a memoized SingleListItem component to render each item and handles click events. The selected item is tracked using a state variable and reset when the list of items changes. Prop types are defined using PropTypes, and the component is optimized for performance using memoization.
